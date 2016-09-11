@@ -4,7 +4,7 @@ My first steps after installing Fedora
 
 ```bash
 sudo dnf update
-sudo dnf install dkms screen 
+sudo dnf install dkms screen htop vim-enhanced
 ```
 
 # ssh: enable it on boot and restart
