@@ -4,7 +4,7 @@ My first steps after installing Fedora
 
 ```bash
 sudo dnf update
-sudo dnf install dkms screen htop vim-enhanced environment-modules
+sudo dnf install dkms screen htop vim-enhanced environment-modules fuse-sshfs
 ```
 
 # ssh: enable it on boot and restart
