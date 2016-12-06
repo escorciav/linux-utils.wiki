@@ -31,3 +31,7 @@ sudo dnf install cmake curl readline-devel ncurses-devel nodejs npm czmq czmq-de
 ```
 
 For go back, check your `dnf history`. There should be a way to `undo` to go back to a specific index 😉 .
+
+> Note for conda users: it seems that most of the dependencies are in anaconda or conda-forge. `npm, czmq, ImageMagick, GraphicsMagick` are not there. All the others have to be tested.
+
+> There are binaries for lua-5.2 in conda-forge.
