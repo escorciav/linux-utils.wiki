@@ -16,6 +16,36 @@ sudo systemctl enable sshd
 sudo systemctl restart sshd
 ```
 
+## Supercharge terminal with power-line
+
+[Worth to try](https://fedoramagazine.org/add-power-terminal-powerline/) if you love your shell.
+
+__Caveats__
+
+If you get an error related with `inotify limits` (details below). Follow [this](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers) to fix it.
+
+```
+Traceback (most recent call last):
+  File "<string>", line 12, in <module>
+  File "/usr/lib/python3.6/site-packages/powerline/__init__.py", line 913, in setup
+    self.do_setup(*args, **kwargs)
+  File "/usr/lib/python3.6/site-packages/powerline/vim.py", line 211, in do_setup
+    self.update_renderer()
+  File "/usr/lib/python3.6/site-packages/powerline/__init__.py", line 859, in update_renderer
+    self.create_renderer(**cr_kwargs)
+  File "/usr/lib/python3.6/site-packages/powerline/__init__.py", line 598, in create_renderer
+    self.config_loader.set_watcher(self.common_config['watcher'])
+  File "/usr/lib/python3.6/site-packages/powerline/lib/config.py", line 84, in set_watcher
+    self.watcher.transfer_calls(watcher)
+  File "/usr/lib/python3.6/site-packages/powerline/lib/config.py", line 49, in transfer_calls
+    getattr(watcher, attr)(*args, **kwargs)
+  File "/usr/lib/python3.6/site-packages/powerline/lib/watcher/inotify.py", line 100, in watch
+    self.handle_error()
+  File "/usr/lib/python3.6/site-packages/powerline/lib/inotify.py", line 138, in handle_error
+    raise OSError(eno, self.os.strerror(eno) + str(extra))
+OSError: [Errno 28] No space left on deviceYou may need to increase the inotify limits on your system, via /proc/sys/fs/inotify/max_user_*
+```
+
 # Build RPM
 
 - The best [guide](https://ask.fedoraproject.org/en/question/87205/how-do-i-install-a-src-rpm-with-dnf/) to compile RPMs as non-root user.
