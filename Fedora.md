@@ -6,7 +6,7 @@ Cool things  for Fedora
 
 ```bash
 sudo dnf update
-sudo dnf install dkms screen htop vim-enhanced environment-modules fuse-sshfs
+sudo dnf install dkms screen htop vim-enhanced environment-modules fuse-sshfs kernel-devel kernel-headers gcc acpid libglvnd-glx libglvnd-opengl libglvnd-devel pkgconfig powerline powerline-fonts tmux-powerline vim-powerline
 ```
 
 ## ssh: enable it on boot and restart
@@ -17,6 +17,8 @@ sudo systemctl restart sshd
 ```
 
 ## Supercharge terminal with power-line
+
+In case, you haven't installed power-line.
 
 [Worth to try](https://fedoramagazine.org/add-power-terminal-powerline/) if you love your shell.
 
