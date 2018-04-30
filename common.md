@@ -1,0 +1,25 @@
+Commands and process that I search every once in a while
+
+# ssh-agent running?
+
+```
+if [ $(ps ax | grep [s]sh-agent | wc -l) -gt 0 ] ; then
+    echo "ssh-agent is already running"
+else
+    eval $(ssh-agent -s)
+    if [ "$(ssh-add -l)" == "The agent has no identities." ] ; then
+        echo "add you key to ssh-agent";
+    fi
+fi
+```
+
+Credits: [SO](https://stackoverflow.com/a/48509425)
+
+# Add key to ssh-agent
+
+```
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+```
+
+Credits: [Github](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent)
