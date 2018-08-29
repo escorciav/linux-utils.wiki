@@ -23,3 +23,15 @@ ssh-add ~/.ssh/id_rsa
 ```
 
 Credits: [Github](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent)
+
+# tar
+
+## add files not symlinks
+
+Apparently, tar adds symlink-files as symlinks (which is really nice), to archive the file itself use `-h`.
+
+Credits: [SO](https://unix.stackexchange.com/questions/32633/how-to-create-backup-from-symbolic-links)
+
+# rsync
+
+WIP: nice explanation [here](https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/)
