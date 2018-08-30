@@ -35,3 +35,19 @@ Credits: [SO](https://unix.stackexchange.com/questions/32633/how-to-create-backu
 # rsync
 
 WIP: nice explanation [here](https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/)
+
+## considerations for exFAT drives
+
+Check [this](https://www.scivision.co/rsync-to-exfat-drive/)
+
+Thanks: Bhautik Joshi
+
+# Split
+
+split large files, check [this](https://www.tecmint.com/split-large-tar-into-multiple-files-of-certain-size/)
+
+# md5
+
+md5sum in Linux
+
+md5 in [osx](http://osxdaily.com/2009/10/13/check-md5-hash-on-your-mac/)
