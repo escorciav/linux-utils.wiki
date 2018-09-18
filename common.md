@@ -36,9 +36,13 @@ Credits: [SO](https://unix.stackexchange.com/questions/32633/how-to-create-backu
 
 WIP: nice explanation [here](https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/)
 
-The simplest instancitation, but not the best transfer performance
+The simplest instantiation, but not the best transfer performance
 
-`rsync -a --progress --stats /source/a/ /dest/a`
+`rsync -a --progress /source/a/ /dest/a`
+
+in case you don't wanna preserve ownerships (users, etc.)
+
+`rsync -rlptD --progress /source/a/ /dest/a`
 
 ## considerations for exFAT drives
 
