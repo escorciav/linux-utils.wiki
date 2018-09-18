@@ -36,9 +36,17 @@ Credits: [SO](https://unix.stackexchange.com/questions/32633/how-to-create-backu
 
 WIP: nice explanation [here](https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/)
 
+The simplest instancitation, but not the best transfer performance
+
+`rsync -a --progress --stats /source/a/ /dest/a`
+
 ## considerations for exFAT drives
 
-Check [this](https://www.scivision.co/rsync-to-exfat-drive/)
+Apparently, exFAT drives are picky. Hopefully, there are workarounds:
+
+`rsync -rltD --progress /source/a/ /dest/a`
+
+Check [this](https://www.scivision.co/rsync-to-exfat-drive/) from details
 
 Thanks: Bhautik Joshi
 
