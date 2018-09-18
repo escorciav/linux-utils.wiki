@@ -44,7 +44,15 @@ Thanks: Bhautik Joshi
 
 # Split
 
-split large files, check [this](https://www.tecmint.com/split-large-tar-into-multiple-files-of-certain-size/)
+Split large files in chunks of ~5G.
+
+`split -b 5G big-filename big-filename.part`
+
+To recover the original file just do:
+
+`cat big-filename.part* > big-filename`
+
+Credits: [tecmint](https://www.tecmint.com/split-large-tar-into-multiple-files-of-certain-size/)
 
 # md5
 
