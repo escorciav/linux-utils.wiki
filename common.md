@@ -71,3 +71,7 @@ Credits: [tecmint](https://www.tecmint.com/split-large-tar-into-multiple-files-o
 md5sum in Linux
 
 md5 in [osx](http://osxdaily.com/2009/10/13/check-md5-hash-on-your-mac/)
+
+# other unix tricks
+
+WIP: move them from [gist](https://gist.github.com/escorciav/c283bad0e98f01ac86b565fd7b83e71a) to here.
