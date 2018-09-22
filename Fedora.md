@@ -9,6 +9,10 @@ sudo dnf update
 sudo dnf install dkms screen htop vim-enhanced environment-modules fuse-sshfs kernel-devel kernel-headers gcc acpid libglvnd-glx libglvnd-opengl libglvnd-devel pkgconfig powerline powerline-fonts tmux-powerline vim-powerline
 ```
 
+Packages to consider:
+
+`pv`: useful to keep track of things such as taring :thinking: 
+
 ## ssh: enable it on boot and restart
 
 ```bash
