@@ -32,6 +32,14 @@ Apparently, tar adds symlink-files as symlinks (which is really nice), to archiv
 
 Credits: [SO](https://unix.stackexchange.com/questions/32633/how-to-create-backup-from-symbolic-links)
 
+## track progress
+
+WIP: not test
+
+`tar cf - /folder-with-big-files -P | pv -s $(du -sb /folder-with-big-files | awk '{print $1}') | gzip > big-files.tar.gz`
+
+Credits: [SE](https://superuser.com/questions/168749/is-there-a-way-to-see-any-tar-progress-per-file?answertab=votes#tab-top)
+
 # rsync
 
 WIP: nice explanation [here](https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/)
